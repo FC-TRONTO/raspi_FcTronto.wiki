@@ -1,3 +1,4 @@
+各モジュールの内部仕様、メモ書きを記載しています。
 - [WebIOPi](https://github.com/FC-TRONTO/raspi_FcTronto/wiki/WebIOPi) : 作成中
 - [シリアル通信](https://github.com/FC-TRONTO/raspi_FcTronto/wiki/%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1) : 作成完了
 - [メイン処理](https://github.com/FC-TRONTO/raspi_FcTronto/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E5%87%A6%E7%90%86) : 作成中
